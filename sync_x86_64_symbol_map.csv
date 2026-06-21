@@ -1,0 +1,88 @@
+original_symbol,analyst_name,confidence,description
+FUN_004001c0,internet_checksum,CONFIRMED,Internet checksum de 16 bits.
+FUN_00400202,ipv4_header_checksum_wrapper,INFERRED,Wrapper cujo protótipo foi perdido pelo Ghidra.
+FUN_0040020b,ipv4_udp_checksum,CONFIRMED,Checksum UDP usando pseudo-cabeçalho IPv4.
+FUN_004002c2,ipv4_tcp_checksum,CONFIRMED,Checksum TCP usando pseudo-cabeçalho IPv4.
+FUN_004003b1,register_attack_handler,CONFIRMED,Registra ID e ponteiro do handler na tabela global.
+FUN_004003d1,initialize_attack_handlers,CONFIRMED,Registra os IDs 0x01 a 0x0f.
+FUN_004004c8,terminate_running_job_slot,CONFIRMED,Mata e limpa uma das cinco entradas de jobs ativos.
+FUN_004004c9,ghidra_overlap_artifact_004004c9,UNRESOLVED,Provável função falsa começando um byte após 0x004004c8.
+FUN_00400547,terminate_job_by_identifier,CONFIRMED,Procura um job ativo pelo identificador.
+FUN_004005a7,terminate_all_running_jobs,CONFIRMED,Percorre e encerra todas as cinco entradas.
+FUN_004005d0,get_option_u16,CONFIRMED,Busca opção e converte valor decimal limitado a 16 bits.
+FUN_00400657,get_option_u16_duplicate,CONFIRMED,Segunda cópia da rotina de opção numérica de 16 bits.
+FUN_004006de,get_option_ipv4,CONFIRMED,Busca opção e converte endereço IPv4.
+FUN_0040072f,get_option_u32,CONFIRMED,Busca opção e converte inteiro de 32 bits.
+FUN_004007a3,xorshift128_step_secondary,CONFIRMED,Atualiza um estado xorshift de quatro palavras.
+FUN_00400838,cmwc4096_step,CONFIRMED,PRNG complementary multiply-with-carry com 4096 entradas.
+FUN_00400898,random_range_cmwc,CONFIRMED,Reduz a saída do CMWC a um intervalo.
+FUN_004008cc,random_signed_byte,CONFIRMED,Produz um byte pseudoaleatório assinado.
+FUN_00400c0e,initialize_small_pacing_state,INFERRED,Inicializa estado compacto de temporização.
+FUN_00400c28,initialize_pacing_state,CONFIRMED,Inicializa estrutura de pacing de 0x30 bytes.
+FUN_00400c59,parse_c2_command,CONFIRMED,"Decodifica duração, alvos, opções, handler e jobs."
+FUN_004011ba,calculate_jittered_delay,CONFIRMED,Calcula atraso pseudoaleatório a partir de uma taxa.
+FUN_00401267,check_per_second_budget,CONFIRMED,Controla orçamento de pacotes por segundo.
+FUN_004012ce,check_periodic_burst_pause,CONFIRMED,Insere pausas ocasionais entre rajadas.
+FUN_00401355,apply_post_burst_pacing,CONFIRMED,Aplica pacing de curto e longo prazo.
+FUN_004098bb,build_protocol_shaped_payload,CONFIRMED,Gera buffers aleatórios ou com formatos reconhecíveis.
+FUN_0040aaac,xor_buffer_with_0x59,CONFIRMED,Aplica XOR 0x59 a um buffer.
+FUN_0040aabe,get_decoded_string_entry,CONFIRMED,Obtém ponteiro da tabela de strings decodificadas.
+FUN_0040ab05,decode_and_store_string_entry,CONFIRMED,Decodifica uma string por tabela de substituição.
+FUN_0040ab91,initialize_decoded_string_table,CONFIRMED,"Inicializa caminhos, assinaturas e marcadores internos."
+FUN_0040ae14,start_competitor_killer,CONFIRMED,Inicia processo dedicado ao killer.
+FUN_0040ae3f,find_and_terminate_tcp_port_owner,CONFIRMED,Resolve inode em /proc/net/tcp e procura o PID proprietário.
+FUN_0040b220,clear_relay_frame,CONFIRMED,Zera o frame fixo de 0x40d bytes.
+FUN_0040b22c,disconnect_c2_and_schedule_retry,CONFIRMED,"Fecha conexão, limpa estado e calcula backoff."
+FUN_0040b2c7,store_relay_u16,CONFIRMED,Escreve campo de 16 bits no relay.
+FUN_0040b2cb,load_relay_u16,CONFIRMED,Lê campo de 16 bits do relay.
+FUN_0040b2d7,build_authentication_relay,CONFIRMED,Monta o frame de autenticação com identificador/arquitetura.
+FUN_0040b3c7,malware_main,CONFIRMED,"Inicialização, autodeleção, masking, killer e loop C2."
+FUN_0040beac,xorshift128_step,CONFIRMED,PRNG principal do bot.
+FUN_0040bef4,generate_random_process_name,CONFIRMED,Gera nome pseudoaleatório para o processo.
+FUN_0040bf6e,generate_random_source_port,CONFIRMED,Escolhe porta de origem pseudoaleatória.
+FUN_0040bffa,initialize_bot_prng,CONFIRMED,Inicializa estados do PRNG com tempo e PIDs.
+LAB_00409a98,attack_handler_id_01_at_00409a98,UNRESOLVED,Destino da tabela de handlers; corpo não presente como função na exportação.
+LAB_0040862c,attack_handler_id_02_at_0040862c,UNRESOLVED,Destino da tabela de handlers; corpo não presente como função na exportação.
+LAB_0040145b,attack_handler_id_03_at_0040145b,UNRESOLVED,Destino da tabela de handlers; corpo não presente como função na exportação.
+LAB_0040788d,attack_handler_id_04_at_0040788d,UNRESOLVED,Destino da tabela de handlers; corpo não presente como função na exportação.
+LAB_00405221,attack_handler_id_05_at_00405221,UNRESOLVED,Destino da tabela de handlers; corpo não presente como função na exportação.
+LAB_004059ad,attack_handler_id_06_at_004059ad,UNRESOLVED,Destino da tabela de handlers; corpo não presente como função na exportação.
+LAB_00404d57,attack_handler_id_07_at_00404d57,UNRESOLVED,Destino da tabela de handlers; corpo não presente como função na exportação.
+LAB_00404720,attack_handler_id_08_at_00404720,UNRESOLVED,Destino da tabela de handlers; corpo não presente como função na exportação.
+LAB_00403eba,attack_handler_id_09_at_00403eba,UNRESOLVED,Destino da tabela de handlers; corpo não presente como função na exportação.
+LAB_00403517,attack_handler_id_0a_at_00403517,UNRESOLVED,Destino da tabela de handlers; corpo não presente como função na exportação.
+LAB_0040660c,attack_handler_id_0b_fivem_at_0040660c,UNRESOLVED,Destino da tabela de handlers; corpo não presente como função na exportação.
+LAB_00402b67,attack_handler_id_0c_at_00402b67,UNRESOLVED,Destino da tabela de handlers; corpo não presente como função na exportação.
+LAB_00406b3d,attack_handler_id_0d_at_00406b3d,UNRESOLVED,Destino da tabela de handlers; corpo não presente como função na exportação.
+LAB_00406195,attack_handler_id_0e_at_00406195,UNRESOLVED,Destino da tabela de handlers; corpo não presente como função na exportação.
+LAB_00400ada,attack_handler_id_0f_at_00400ada,UNRESOLVED,Destino da tabela de handlers; corpo não presente como função na exportação.
+DAT_0052012c,g_c2_socket_fd,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528fc4,g_c2_authenticated,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528fe4,g_c2_connection_state,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+_DAT_00528fd0,g_c2_last_attempt_time,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528fe0,g_c2_failure_count,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00520124,g_c2_retry_delay_seconds,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528fe8,g_c2_hostname_decoded,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00529000,g_decoded_c2_hostname,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00520128,g_c2_port_storage,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+_DAT_00528fc8,g_c2_last_keepalive_time,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528fd8,g_c2_connect_started_time,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528fc0,g_local_ipv4_address,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00529020,g_rng_state_a,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00529024,g_rng_state_b,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00529028,g_rng_state_c,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_0052902c,g_rng_state_d,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_0052f620,g_command_table_id_base,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_0052f628,g_command_table_handler_base,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528e20,g_running_job_pid_base,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528e28,g_running_job_started_at_base,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528e30,g_running_job_duration_base,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528e32,g_running_job_command_id_base,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528e33,g_running_job_active_base,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528e34,g_running_job_identifier_base,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528ee0,g_active_command_pid_base,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528ee8,g_active_command_started_at_base,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528ef0,g_active_command_duration_base,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528ef2,g_active_command_id_base,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528ef3,g_active_command_in_use_base,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.
+DAT_00528ef4,g_active_command_tag_base,INFERRED,Nome atribuído a partir do padrão de acesso e do fluxo de dados.

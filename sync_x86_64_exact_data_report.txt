@@ -1,0 +1,42 @@
+SYNC.X86_64 — EXACT BINARY DATA REPORT
+
+SHA-256: 2df09bfb9a61837bdc68cd2c895e4802deb2148198d76e4b5988bc90c01980c4
+.rodata VA=0x0041cf60 offset=0x0001cf60 size=0x2f21
+.data   VA=0x00520040 offset=0x00020040 size=0x8d68
+.bss    VA=0x00528dc0 size=0x134d8
+
+Decoded main C2: nexthosting.eu.orgB:1222
+
+Decoded substitution alphabet FROM:
+MLSDFQWYXNCZRPOKGIUTABVHEJtfqomaechlynudwvjrxigkzsbp7890254163=@^$
+
+Decoded substitution alphabet TO:
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789./ -
+
+Decoded string entries:
+0x00: dnsresolve.socialgains.cf [literal in code]
+0x01: <UNRESOLVED: raw non-ASCII entry> [raw bytes at 0x0041db12; decoding unresolved]
+0x02: /proc/self/exe [raw bytes at 0x0041db26]
+0x03: /proc/ [literal in code]
+0x04: /maps [literal in code]
+0x05: /exe [raw bytes at 0x0041db30]
+0x06: /comm [literal in code]
+0x07: /cwd [raw bytes at 0x0041db48]
+0x08: /var/tmp [literal in code]
+0x09: /var [raw bytes at 0x0041db56]
+0x0a: pizza [literal in code]
+0x0b: dongs [literal in code]
+0x0c: helperOfHelping [literal in code]
+0x0d: slave [literal in code]
+0x0e: farted [literal in code]
+0x0f: lolfgt [literal in code]
+0x10: wolfexecbin [literal in code]
+0x11: telneton [literal in code]
+0x12: PLSDIE [literal in code]
+0x13: POST /cdn-cgi/ [literal in code]
+0x14: /proc/net/tcp [literal in code]
+0x15: GET / HTTP/1.0 [literal in code]
+0x16: uc-httpd 1.0.0 [literal in code]
+0x17: Condi botnet version 7.2 made by zxcr9999 [literal in code]
+0x18: /fd [raw bytes at 0x0041dc0c]
+0x1a: /tmp/file.lck [literal in code]
